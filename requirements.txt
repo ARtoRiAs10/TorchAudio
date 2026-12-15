@@ -1,5 +1,2 @@
-torch
-torchaudio
-jupyter
-matplotlib
-librosa
+torch>=2.2
+torchaudio>=2.2

@@ -1,0 +1,11 @@
+[project]
+name = "torchaudio-practice"
+version = "1.0.0"
+description = "Torchaudio practice: core-topic lessons (synthetic, offline) + upstream tutorial notebooks"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.2", "torchaudio>=2.2"]
+
+[tool.ruff]
+line-length = 120
+[tool.pytest.ini_options]
+testpaths = ["tests"]
