@@ -26,7 +26,7 @@ def save_wave(path, wave, sr=16000):
     torchaudio's codec backend (torchcodec/ffmpeg) is unavailable."""
     try:
         torchaudio.save(str(path), wave, sr)
-    except Exception:
+    except Exception:  # noqa: BLE001 - codec backend missing is exactly the fallback case
         import wave as _wave
 
         pcm = (wave[0].clamp(-1, 1) * 32767).to(torch.int16).numpy().tobytes()
@@ -38,7 +38,7 @@ def save_wave(path, wave, sr=16000):
 def load_wave(path):
     try:
         return torchaudio.load(str(path))
-    except Exception:
+    except Exception:  # noqa: BLE001 - codec backend missing is exactly the fallback case
         import wave as _wave
 
         with _wave.open(str(path), "rb") as wf:
