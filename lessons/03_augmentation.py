@@ -8,6 +8,8 @@ import torch
 import torchaudio
 
 from lessons.audio_data import sine_wave
+
+
 def mel_spec(waveform, sr=16000, n_mels=64):
     return torchaudio.transforms.MelSpectrogram(sample_rate=sr, n_mels=n_mels)(waveform)
 

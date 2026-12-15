@@ -4,7 +4,6 @@ Concept: long audio is processed in chunks with overlap (streaming ASR front-end
 Use case: live transcription, hearing aids, always-on keyword spotting.
 Run: PYTHONPATH=. python -m lessons.06_streaming
 """
-import torch
 
 from lessons.audio_data import sine_wave
 

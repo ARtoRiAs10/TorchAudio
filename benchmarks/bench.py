@@ -1,6 +1,8 @@
 """Benchmarks — torchaudio transforms + tiny classifier step (CPU, synthetic).
 Run: PYTHONPATH=. python benchmarks/bench.py"""
-import importlib.util, sys, timeit
+import importlib.util
+import sys
+import timeit
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,7 +15,7 @@ def load(name):
     return mod
 
 
-from lessons.audio_data import sine_wave  # noqa: E402
+from lessons.audio_data import sine_wave
 
 l02 = load("02_transforms")
 w = sine_wave()

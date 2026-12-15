@@ -4,7 +4,6 @@ Concept: models rarely eat raw waveforms; mel/MFCC features compress perceptuall
 Use case: ASR front-ends, audio tagging, speaker ID.
 Run: PYTHONPATH=. python -m lessons.02_transforms
 """
-import torch
 import torchaudio
 
 from lessons.audio_data import sine_wave

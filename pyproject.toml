@@ -7,5 +7,7 @@ dependencies = ["torch>=2.2", "torchaudio>=2.2"]
 
 [tool.ruff]
 line-length = 120
+[tool.ruff.lint.per-file-ignores]
+"lessons/*.py" = ["N999"]  # numbered lesson files run via `python -m lessons.0X_...`
 [tool.pytest.ini_options]
 testpaths = ["tests"]

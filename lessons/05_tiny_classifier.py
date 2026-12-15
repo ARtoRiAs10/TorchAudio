@@ -5,8 +5,8 @@ Use case: keyword spotting / sound classification prototypes.
 Run: PYTHONPATH=. python -m lessons.05_tiny_classifier
 """
 import torch
-import torch.nn as nn
 import torchaudio
+from torch import nn
 
 from lessons.audio_data import tone_dataset
 
